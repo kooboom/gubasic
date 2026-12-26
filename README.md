@@ -24,11 +24,13 @@ Draw a form → double-click a control → write a few lines of BASIC → press 
 |---|---|
 | <img src="docs/images/calculator.png" width="273" alt="The calculator example running"> | <img src="docs/images/scores.png" width="505" alt="The Scores example running"> |
 
-Both are in the IDE's examples, next to hello, quiz, typing, askname, weather (the weather now, through `Http` and JSON) and notes (notes kept in the app's own `Database`).
+Both are in the IDE's examples, next to hello, quiz, typing, askname, weather (the weather now, through `Http` and JSON), notes (notes kept in the app's own `Database`), livequiz (phones answer, a TV shows the race), shooter (a shooting game) and duel (a fighting game for two on one keyboard, or one against the computer).
 
-> **Status: stage 3, v0.4 "For work" complete** ([v0.4.0](https://github.com/kooboom/gubasic/releases/tag/v0.4.0), a development build).
+> **Status: stage 3, v0.8 "Fighting game" complete** ([v0.8.0](https://github.com/kooboom/gubasic/releases/tag/v0.8.0), a development build).
 >
 > - **What you can do now:** draw forms with buttons, labels, text boxes, lists, grids, menus and more; write event handlers in an editor that colours, completes and explains; run with F5; keep projects in the browser or as folders; export web, Windows and macOS apps. For work: open and save dialogs, text and CSV files, dates and `Format`, the `Grid` control and PDF files; `Http` and JSON for web services; `Database` (SQLite) for an app's own data; a debugger with breakpoints, stepping and an Immediate window.
+> - **Together:** `WebSocket`, and `Room` for several devices in one program at once, over a [relay server](docs/RELAY_SERVER.md). The desktop IDE runs one of its own for trying things out; in the web IDE, write a relay server's address in `Room.Server`.
+> - **Games:** `Sprite` with frames, mirroring and collision tests; sound effects and music; keys held at once or counted once per press.
 > - **Also:** the IDE as an app for macOS and Windows ([apps/ide](apps/ide)), and the [playground](https://kooboom.github.io/gubasic), the language on its own.
 > - **Known limits:** the macOS and Windows apps are unsigned development builds; phone apps (stage 3) come later. The full list: [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md). What comes next: [ROADMAP](docs/ROADMAP.md).
 >
