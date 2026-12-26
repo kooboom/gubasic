@@ -26,7 +26,7 @@
 
 둘 다 IDE의 예제에 있고, hello, quiz, typing, askname, weather(`Http`와 JSON으로 보는 지금 날씨), notes(앱 자신의 `Database`에 보관하는 메모), livequiz(폰으로 답하고 TV에 경주를 보이는 퀴즈), shooter(슈팅 게임), duel(한 키보드에서 둘이, 또는 혼자 컴퓨터와 하는 격투 게임)도 함께 있습니다.
 
-> **상태: 3단계 v0.8 "격투 게임" 완료**([v0.8.0](https://github.com/kooboom/gubasic/releases/tag/v0.8.0), 개발판).
+> **상태: 3단계 v0.8 "격투 게임" 완료**([v0.8.1](https://github.com/kooboom/gubasic/releases/tag/v0.8.1), 개발판).
 >
 > - **지금 할 수 있는 것:** 버튼, 레이블, 텍스트 상자, 목록, 그리드, 메뉴 들로 폼을 그리고, 색을 입히고 이름을 완성하고 오류를 설명해 주는 편집기로 이벤트 처리기를 쓰고, F5로 실행합니다. 프로젝트는 브라우저나 폴더에 보관하고, 웹·Windows·macOS 앱으로 내보냅니다. 업무에 쓰는 것: 열기·저장 대화상자, 텍스트·CSV 파일, 날짜와 `Format`, `Grid` 컨트롤, PDF 파일, 웹 서비스를 위한 `Http`와 JSON, 앱 자신의 데이터를 위한 `Database`(SQLite), 중단점, 한 단계씩 실행, 직접 실행 창이 있는 디버거.
 > - **함께 쓰기:** `WebSocket`, 그리고 여러 기기가 [중계 서버](docs/RELAY_SERVER.ko.md)를 거쳐 한 프로그램을 동시에 쓰는 `Room`. 데스크톱 IDE는 시험해 볼 중계 서버를 스스로 띄웁니다. 웹 IDE에서는 `Room.Server`에 중계 서버 주소를 적습니다.
